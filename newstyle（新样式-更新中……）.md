@@ -18,4 +18,4 @@
 [listyle](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/listyle.html)
 
 #### 7.cal()的学习
-[cal.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/cal.css)
+[cal.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/cal.css) 附：[外国人写的参考](https://osvaldas.info/imitating-calc-fallback-fixed-width-sidebar-in-responsive-layout)
