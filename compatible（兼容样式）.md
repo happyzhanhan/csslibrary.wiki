@@ -22,5 +22,8 @@ _background-color:#1e0bd1;
 .background-color:#00deff\9;
 ```
 
-##### 附：[css各浏览器兼容表](http://code.ciaoca.com/style/css-cheat-sheet/)
+##### 附：1.[css各浏览器兼容表](http://code.ciaoca.com/style/css-cheat-sheet/)
+          2.[csshack百度详解](https://baike.baidu.com/item/css%20hack?fr=aladdin)(css hack)
+
+
 
