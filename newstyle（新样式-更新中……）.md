@@ -10,3 +10,6 @@
 
 #### 4.响应式新技能（:root的灵活使用）
 [responsive.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/responsive.css)
+
+#### 5.复选框样式修改（:checked的灵活使用）
+[inputstyle.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/inputstyle.css)
