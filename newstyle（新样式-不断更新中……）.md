@@ -1,0 +1,12 @@
+#### 1.文本溢出显示省略号（这个经常需要使用哦）
+[ellipsis.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/ellipsis.css)(ellipsis使用)
+
+#### 2.垂直居中的方法（这个按照情况使用哦）
+[center.html](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/ellipsis.css)
+附：[百度详细规则解说](https://jingyan.baidu.com/article/fec7a1e5ddaa051191b4e77b.html)
+
+#### 3.正方形的方法（这个按照情况使用哦）
+[placeholder.html](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/placeholder.html)
+
+#### 4.响应式新技能（:root的灵活使用）
+[responsive.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/responsive.css)
