@@ -13,3 +13,6 @@
 
 #### 5.复选框样式修改（:checked的灵活使用）
 [inputstyle.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/inputstyle.css)
+
+#### 6.LI的水平居中对齐（fit-content的学习）
+[listyle](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/listyle.html)
