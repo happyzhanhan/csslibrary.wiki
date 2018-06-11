@@ -19,3 +19,6 @@
 
 #### 7.cal()做响应式布局（cal()的学习）
 [cal.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/cal.css) 附：[外国人写的参考](https://osvaldas.info/imitating-calc-fallback-fixed-width-sidebar-in-responsive-layout)
+
+#### 8.气泡样式对话框（兼容IE6-10、Chrome、Firefox等基本上所有主流浏览器）
+[poptip.html](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/poptip.html)
