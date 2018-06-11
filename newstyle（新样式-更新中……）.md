@@ -16,3 +16,6 @@
 
 #### 6.LI的水平居中对齐（fit-content的学习）
 [listyle](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/listyle.html)
+
+#### 7.cal()的学习
+[cal.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/cal.css)
