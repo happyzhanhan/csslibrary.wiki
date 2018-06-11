@@ -22,3 +22,6 @@
 
 #### 8.气泡样式对话框（兼容IE6-10、Chrome、Firefox等基本上所有主流浏览器）
 [poptip.html](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/poptip.html)
+
+#### 9.透明图片改颜色（filter: drop-shadow()的学习）
+[pngfill.html](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/pngfill.html)
