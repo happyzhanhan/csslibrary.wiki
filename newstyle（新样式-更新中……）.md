@@ -17,5 +17,5 @@
 #### 6.LI的水平居中对齐（fit-content的学习）
 [listyle](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/listyle.html)
 
-#### 7.cal()的学习
+#### 7.cal()做响应式布局（cal()的学习）
 [cal.css](https://github.com/happyzhanhan/csslibrary/blob/master/newstyle/cal.css) 附：[外国人写的参考](https://osvaldas.info/imitating-calc-fallback-fixed-width-sidebar-in-responsive-layout)
